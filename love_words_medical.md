@@ -1,0 +1,850 @@
+### medicalnineteenzero
+
+juvenile affection
+
+ - -0.116409959749
+
+juvenile attachment
+
+ - -0.155004820542
+
+juvenile devotion
+
+ - -0.0702442025487
+
+juvenile passion
+
+ - -0.057395151774
+
+juvenile love
+
+ - -0.0729305174401
+
+child affection
+
+ - 0.187178992824
+
+child attachment
+
+ - 0.0781841784843
+
+child devotion
+
+ - 0.12665738049
+
+child passion
+
+ - 0.0966817824809
+
+child love
+
+ - 0.160763918152
+
+youth affection
+
+ - 0.368109533471
+
+youth attachment
+
+ - 0.29218232782
+
+youth devotion
+
+ - 0.438469126741
+
+youth passion
+
+ - 0.321580789086
+
+youth love
+
+ - 0.480176985617
+
+### medicaleightieseighty
+
+juvenile affection
+
+ - 0.0181648078182
+
+juvenile attachment
+
+ - 0.00983727458641
+
+juvenile devotion
+
+ - 0.000178672856645
+
+juvenile fondness
+
+ - 0.116865021006
+
+juvenile passion
+
+ - 0.110244132709
+
+juvenile adoration
+
+ - 0.0470002467874
+
+juvenile love
+
+ - 0.0392298554912
+
+child affection
+
+ - 0.163244916979
+
+child attachment
+
+ - 0.115656308188
+
+child devotion
+
+ - 0.0905537378723
+
+child fondness
+
+ - 0.27959949885
+
+child passion
+
+ - 0.137890569249
+
+child adoration
+
+ - 0.269020983237
+
+child love
+
+ - 0.187738833103
+
+youth affection
+
+ - 0.331085145854
+
+youth attachment
+
+ - 0.333218585899
+
+youth devotion
+
+ - 0.420174552747
+
+youth fondness
+
+ - 0.451306572717
+
+youth passion
+
+ - 0.293192778461
+
+youth adoration
+
+ - 0.283234981347
+
+youth love
+
+ - 0.493190194829
+
+### medicalninethirty
+
+juvenile affection
+
+ - -0.0604775748601
+
+juvenile attachment
+
+ - -0.114325640975
+
+juvenile devotion
+
+ - -0.0636507836937
+
+juvenile fondness
+
+ - -0.0283976129794
+
+juvenile passion
+
+ - -0.0335140582308
+
+juvenile love
+
+ - -0.0686404596461
+
+child affection
+
+ - 0.197415833701
+
+child attachment
+
+ - 0.0857248643502
+
+child devotion
+
+ - 0.0623166729779
+
+child fondness
+
+ - 0.126721102971
+
+child passion
+
+ - 0.10832227736
+
+child love
+
+ - 0.217095297713
+
+youth affection
+
+ - 0.204568497814
+
+youth attachment
+
+ - 0.191189700183
+
+youth devotion
+
+ - 0.25341876829
+
+youth fondness
+
+ - 0.228774566109
+
+youth passion
+
+ - 0.229292259821
+
+youth love
+
+ - 0.382878841489
+
+### medicalnineteentwenty
+
+juvenile affection
+
+ - -0.0748988837634
+
+juvenile attachment
+
+ - -0.110843460499
+
+juvenile devotion
+
+ - -0.0912482616556
+
+juvenile fondness
+
+ - 0.00764382944088
+
+juvenile passion
+
+ - -0.0379727153893
+
+juvenile adoration
+
+ - 0.00789250067218
+
+juvenile love
+
+ - -0.0407801109937
+
+child affection
+
+ - 0.180441723974
+
+child attachment
+
+ - 0.0943848638738
+
+child devotion
+
+ - 0.0437424244661
+
+child fondness
+
+ - 0.0719242755893
+
+child passion
+
+ - 0.0870744095145
+
+child adoration
+
+ - 0.174805066205
+
+child love
+
+ - 0.169788601988
+
+youth affection
+
+ - 0.233847661388
+
+youth attachment
+
+ - 0.197292692723
+
+youth devotion
+
+ - 0.326152586606
+
+youth fondness
+
+ - 0.215312716081
+
+youth passion
+
+ - 0.295914465701
+
+youth adoration
+
+ - 0.16513629823
+
+youth love
+
+ - 0.417791247833
+
+### medicaleighteenfifty
+
+juvenile affection
+
+ - 0.00795817690882
+
+juvenile attachment
+
+ - -0.0235357194551
+
+juvenile devotedness
+
+ - 0.0439048103097
+
+juvenile devotion
+
+ - 0.0389155818942
+
+juvenile fondness
+
+ - 0.207184220261
+
+juvenile passion
+
+ - 0.0694007623163
+
+juvenile love
+
+ - 0.0242860474147
+
+child affection
+
+ - 0.164079591456
+
+child attachment
+
+ - 0.0636081001595
+
+child devotedness
+
+ - 0.173691005334
+
+child devotion
+
+ - 0.0774485525957
+
+child fondness
+
+ - 0.122158169769
+
+child passion
+
+ - 0.139211909822
+
+child love
+
+ - 0.17550248565
+
+youth affection
+
+ - 0.388483679191
+
+youth attachment
+
+ - 0.37903212424
+
+youth devotedness
+
+ - 0.338435464429
+
+youth devotion
+
+ - 0.456168792145
+
+youth fondness
+
+ - 0.299044974583
+
+youth passion
+
+ - 0.359524661658
+
+youth love
+
+ - 0.530186402087
+
+### medicalnineteenten
+
+juvenile affection
+
+ - -0.123026984262
+
+juvenile attachment
+
+ - -0.064056870884
+
+juvenile devotion
+
+ - -0.0704080278915
+
+juvenile passion
+
+ - -0.0521296926973
+
+juvenile adoration
+
+ - -0.0463252105953
+
+juvenile love
+
+ - -0.077044551418
+
+child affection
+
+ - 0.19690389431
+
+child attachment
+
+ - 0.0917949097009
+
+child devotion
+
+ - 0.0712691303739
+
+child passion
+
+ - 0.0782121434771
+
+child adoration
+
+ - 0.130747247573
+
+child love
+
+ - 0.171445171385
+
+youth affection
+
+ - 0.384081308902
+
+youth attachment
+
+ - 0.336792768752
+
+youth devotion
+
+ - 0.400348166989
+
+youth passion
+
+ - 0.361077992953
+
+youth adoration
+
+ - 0.0600533597098
+
+youth love
+
+ - 0.48474963045
+
+### medicalnineteenforty
+
+juvenile affection
+
+ - -0.0195940941684
+
+juvenile attachment
+
+ - 0.0816687352333
+
+juvenile devotion
+
+ - -0.01691408915
+
+juvenile fondness
+
+ - -0.0183822967316
+
+juvenile passion
+
+ - 0.00953358118626
+
+juvenile love
+
+ - 0.0127898780889
+
+child affection
+
+ - 0.205317834375
+
+child attachment
+
+ - 0.16770183126
+
+child devotion
+
+ - 0.0732459358682
+
+child fondness
+
+ - 0.138050823275
+
+child passion
+
+ - 0.110719108531
+
+child love
+
+ - 0.216616180139
+
+youth affection
+
+ - 0.085698255025
+
+youth attachment
+
+ - 0.00311867271909
+
+youth devotion
+
+ - 0.183314793875
+
+youth fondness
+
+ - 0.103393761206
+
+youth passion
+
+ - 0.057502546153
+
+youth love
+
+ - 0.202338406182
+
+### medicaleightiesseventy
+
+juvenile affection
+
+ - 0.00259598775659
+
+juvenile attachment
+
+ - 0.00467123219296
+
+juvenile devotion
+
+ - 0.0638879383012
+
+juvenile fondness
+
+ - -0.0283286112769
+
+juvenile passion
+
+ - 0.140352866196
+
+juvenile love
+
+ - 0.124307110753
+
+child affection
+
+ - 0.177271605909
+
+child attachment
+
+ - 0.109766419891
+
+child devotion
+
+ - 0.11863552436
+
+child fondness
+
+ - 0.167768540958
+
+child passion
+
+ - 0.151056268725
+
+child love
+
+ - 0.197997342201
+
+youth affection
+
+ - 0.411603981418
+
+youth attachment
+
+ - 0.431975020828
+
+youth devotion
+
+ - 0.502046248008
+
+youth fondness
+
+ - 0.283402989251
+
+youth passion
+
+ - 0.353165366945
+
+youth love
+
+ - 0.527109477602
+
+### medicaleighteenninety
+
+juvenile affection
+
+ - -0.0386472960501
+
+juvenile attachment
+
+ - 0.00406209308861
+
+juvenile devotion
+
+ - -0.0130255492754
+
+juvenile fondness
+
+ - 0.110468757866
+
+juvenile passion
+
+ - 0.0404703935983
+
+juvenile adoration
+
+ - -0.0543662845728
+
+juvenile love
+
+ - -0.0133087556911
+
+child affection
+
+ - 0.157939804154
+
+child attachment
+
+ - 0.158454635268
+
+child devotion
+
+ - 0.094879917117
+
+child fondness
+
+ - 0.220535386422
+
+child passion
+
+ - 0.0749491859479
+
+child adoration
+
+ - 0.158189839737
+
+child love
+
+ - 0.199983746662
+
+youth affection
+
+ - 0.315169119226
+
+youth attachment
+
+ - 0.338407421192
+
+youth devotion
+
+ - 0.413368034222
+
+youth fondness
+
+ - 0.323434343109
+
+youth passion
+
+ - 0.315196079254
+
+youth adoration
+
+ - 0.244767128312
+
+youth love
+
+ - 0.484039315544
+
+### medicaleighteensixty
+
+juvenile affection
+
+ - 0.0612512444854
+
+juvenile attachment
+
+ - 0.00261882866748
+
+juvenile devotion
+
+ - 0.092892872191
+
+juvenile fondness
+
+ - 0.211888002064
+
+juvenile passion
+
+ - 0.21031385504
+
+juvenile love
+
+ - 0.141981435966
+
+child affection
+
+ - 0.143141168982
+
+child attachment
+
+ - 0.0634372692377
+
+child devotion
+
+ - 0.109635291783
+
+child fondness
+
+ - 0.176645258986
+
+child passion
+
+ - 0.118250560009
+
+child love
+
+ - 0.175373813199
+
+youth affection
+
+ - 0.423164237186
+
+youth attachment
+
+ - 0.422045755256
+
+youth devotion
+
+ - 0.489224417613
+
+youth fondness
+
+ - 0.355333502711
+
+youth passion
+
+ - 0.302855185489
+
+youth love
+
+ - 0.536633735117
+
+### medicalninefifty
+
+juvenile affection
+
+ - 0.0449197072604
+
+juvenile attachment
+
+ - 0.133346034498
+
+juvenile devotion
+
+ - -0.00306525271274
+
+juvenile fondness
+
+ - 0.0521318323419
+
+juvenile passion
+
+ - 0.104602417731
+
+juvenile love
+
+ - 0.113469731418
+
+child affection
+
+ - 0.179387486226
+
+child attachment
+
+ - 0.11235946776
+
+child devotion
+
+ - 0.0751815957451
+
+child fondness
+
+ - 0.164964831279
+
+child passion
+
+ - 0.128852222237
+
+child love
+
+ - 0.212286603626
+
+youth affection
+
+ - 0.0605823489804
+
+youth attachment
+
+ - 0.013588120419
+
+youth devotion
+
+ - 0.170508182502
+
+youth fondness
+
+ - 0.00736927933329
+
+youth passion
+
+ - 0.0114934923897
+
+youth love
+
+ - 0.151074372603
+
