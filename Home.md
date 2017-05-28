@@ -2,15 +2,16 @@ Welcome to the capstone wiki!
 
 This is the wiki containing the results of my word2vec model queries regarding the sentiment felt towards children over time. 
 
-The child words used are:
+love_words = ["affection", "attachment", "devotedness", "devotion", "fondness", "passion", "adoration", "love"]
 
-The Health words used:
+school_words = ["instruction", "schooling", "teaching", "training", "tuition", "tutelage", "tutoring", "school"]
 
-The love words used:
+family_words = ["house", "family", "parents", "kin"]
 
-The family words used:
+health_words = ["health", "fit", "robust", "active", "wellness", "heartiness", "wholesome"]
 
-The education words used:
+
+child_words = ["juvenile", "child", "youth"]
 
 The list of words were found from the Mirram Webster theasarus 
 
