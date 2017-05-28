@@ -9,4 +9,5 @@ Welcome to the capstone wiki!
 ### Medical
 
 [medical models count](medical_models)
+
 [Medical models data](medical_data)
