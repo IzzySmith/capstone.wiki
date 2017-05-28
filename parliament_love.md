@@ -271,6 +271,7 @@ youth love
  - 0.536633735117
 
 ### 1900
+
 ###### juvenile
 
 juvenile affection
@@ -281,41 +282,42 @@ juvenile attachment
 
 juvenile devotion
  - -0.0702442025487
-ninezero
+
+
 juvenile passion
--0.057395151774
-ninezero
+ - -0.057395151774
+
 juvenile love
--0.0729305174401
-juvenile
-c not found
-ninezero
+ - -0.0729305174401
+
+##### child 
+
 child affection
-0.187178992824
-ninezero
+ - 0.187178992824
+
 child attachment
-0.0781841784843
-ninezero
+ - 0.0781841784843
+
 child devotion
-0.12665738049
-ninezero
+ - 0.12665738049
+
 child passion
-0.0966817824809
-ninezero
+ - 0.0966817824809
+
 child love
-0.160763918152
-child
-c not found
-ninezero
+ - 0.160763918152
+
+##### youth
+
 youth affection
-0.368109533471
-ninezero
+ - 0.368109533471
+
 youth attachment
-0.29218232782
-ninezero
+ - 0.29218232782
+
 youth devotion
-0.438469126741
-ninezero
+ - 0.438469126741
+
 youth passion
  - 0.321580789086
 
@@ -339,267 +341,275 @@ juvenile fondness
 
 juvenile passion
  - 0.024526373543
-nineninety
+
 juvenile love
-0.0109601469566
-juvenile
-c not found
-nineninety
+ - 0.0109601469566
+
+##### child
+
 child affection
-0.0195155637028
-nineninety
+ - 0.0195155637028
+
 child attachment
-0.0823281948709
-nineninety
+ - 0.0823281948709
+
 child devotion
-0.086306720365
-nineninety
+ - 0.086306720365
+
 child fondness
-0.0671300753393
-nineninety
+ - 0.0671300753393
+
 child passion
-0.0614199565895
-nineninety
+ - 0.0614199565895
+
 child love
-0.0889824257401
-child
-c not found
-nineninety
+ - 0.0889824257401
+
+##### youth
+
 youth affection
--0.0264292605451
-nineninety
+ - -0.0264292605451
+
 youth attachment
--0.0175423479985
-nineninety
+ - -0.0175423479985
+
 youth devotion
-0.0166713625275
-nineninety
+ - 0.0166713625275
+
 youth fondness
--0.00185352709803
-nineninety
+ - -0.00185352709803
+
 youth passion
-0.0137457447474
-nineninety
+ - 0.0137457447474
+
 youth love
-0.000131102919258
-youth
-c not found
-nineeighty
+ - 0.000131102919258
+
+### 1980
+#### juvenile 
+
 juvenile affection
--0.0115323524599
-nineeighty
+ - -0.0115323524599
+
 juvenile attachment
--0.0383701281285
-nineeighty
+ - -0.0383701281285
+
 juvenile devotion
--0.0707463839149
-nineeighty
+ - -0.0707463839149
+
 juvenile fondness
--0.00249468023615
-nineeighty
+ - -0.00249468023615
+
 juvenile passion
-0.0212609198971
-nineeighty
+ - 0.0212609198971
+
 juvenile love
-0.0224121144537
-juvenile
-c not found
-nineeighty
+ - 0.0224121144537
+
+##### child
+
 child affection
-0.0511229197282
-nineeighty
+ - 0.0511229197282
+
 child attachment
-0.132883318143
-nineeighty
+ - 0.132883318143
+
 child devotion
-0.0281382418364
-nineeighty
+ - 0.0281382418364
+
 child fondness
-0.0586079315823
-nineeighty
+ - 0.0586079315823
+
 child passion
-0.0602750516403
-nineeighty
+ - 0.0602750516403
+
 child love
-0.105009099727
-child
-c not found
-nineeighty
+ - 0.105009099727
+
+##### youth
+
 youth affection
--0.0176242462437
-nineeighty
+ - -0.0176242462437
+
+
 youth attachment
--0.0243003839565
-nineeighty
+ - -0.0243003839565
+
 youth devotion
--0.00106341045718
-nineeighty
+ - -0.00106341045718
+
 youth fondness
-0.0141518472942
-nineeighty
+ - 0.0141518472942
+
 youth passion
--0.00370756907552
-nineeighty
+ - -0.00370756907552
+
 youth love
-0.0116810630102
+ - 0.0116810630102
 youth
-c not found
-nineforty
+
+### 1940
+##### juvenile
+
 juvenile affection
--0.0195940941684
-nineforty
+ - -0.0195940941684
+
 juvenile attachment
-0.0816687352333
-nineforty
+ - 0.0816687352333
+
 juvenile devotion
--0.01691408915
-nineforty
+ - -0.01691408915
+
 juvenile fondness
--0.0183822967316
-nineforty
+ - -0.0183822967316
+
 juvenile passion
-0.00953358118626
-nineforty
+ - 0.00953358118626
+
 juvenile love
-0.0127898780889
-juvenile
-c not found
-nineforty
+ - 0.0127898780889
+
+##### child
+
 child affection
-0.205317834375
-nineforty
+ - 0.205317834375
+
 child attachment
-0.16770183126
-nineforty
+ - 0.16770183126
+
 child devotion
-0.0732459358682
-nineforty
+ - 0.0732459358682
+
 child fondness
-0.138050823275
-nineforty
+ - 0.138050823275
+
 child passion
-0.110719108531
-nineforty
+ - 0.110719108531
+
 child love
-0.216616180139
-child
-c not found
-nineforty
+ - 0.216616180139
+
+##### youth
+
 youth affection
-0.085698255025
-nineforty
+ - 0.085698255025
+
 youth attachment
-0.00311867271909
-nineforty
+ - 0.00311867271909
+
 youth devotion
-0.183314793875
-nineforty
+ - 0.183314793875
+
 youth fondness
-0.103393761206
-nineforty
+ - 0.103393761206
+
 youth passion
-0.057502546153
-nineforty
+ - 0.057502546153
+
 youth love
-0.202338406182
-youth
-c not found
-nineten
+ - 0.202338406182
+
+### 1910
+
+##### juvenile
+
 juvenile affection
--0.123026984262
-nineten
+ - -0.123026984262
+
 juvenile attachment
--0.064056870884
-nineten
+ - -0.064056870884
+
 juvenile devotion
--0.0704080278915
-nineten
+ - -0.0704080278915
+
 juvenile passion
--0.0521296926973
-nineten
+ - -0.0521296926973
+
 juvenile adoration
--0.0463252105953
-nineten
+ - -0.0463252105953
+
 juvenile love
--0.077044551418
-juvenile
-c not found
-nineten
+ - -0.077044551418
+
+##### child
+
 child affection
-0.19690389431
-nineten
+ - 0.19690389431
+
 child attachment
-0.0917949097009
-nineten
+ - 0.0917949097009
+
 child devotion
-0.0712691303739
-nineten
+ - 0.0712691303739
+
 child passion
-0.0782121434771
-nineten
+ - 0.0782121434771
+
 child adoration
-0.130747247573
-nineten
+ - 0.130747247573
+
 child love
-0.171445171385
-child
-c not found
-nineten
+ - 0.171445171385
+
+##### youth
+
 youth affection
-0.384081308902
-nineten
+ - 0.384081308902
+
 youth attachment
-0.336792768752
-nineten
+ - 0.336792768752
+
 youth devotion
-0.400348166989
-nineten
+ - 0.400348166989
+
 youth passion
-0.361077992953
-nineten
+ - 0.361077992953
+
 youth adoration
-0.0600533597098
-nineten
+ - 0.0600533597098
+
 youth love
-0.48474963045
-youth
-c not found
-ninefifty
+ - 0.48474963045
+
+### 1950
+
+##### juvenile
+
 juvenile affection
-0.0449197072604
-ninefifty
+ - 0.0449197072604
+
 juvenile attachment
-0.133346034498
-ninefifty
+ - 0.133346034498
+
 juvenile devotion
--0.00306525271274
-ninefifty
+ - -0.00306525271274
+
 juvenile fondness
-0.0521318323419
-ninefifty
+ - 0.0521318323419
+
 juvenile passion
-0.104602417731
-ninefifty
+ - 0.104602417731
+
 juvenile love
-0.113469731418
-juvenile
-c not found
-ninefifty
+ - 0.113469731418
+
+##### child
+
 child affection
-0.179387486226
-ninefifty
+ - 0.179387486226
+
 child attachment
-0.11235946776
-ninefifty
+ - 0.11235946776
+
 child devotion
-0.0751815957451
-ninefifty
+ - 0.0751815957451
+
 child fondness
-0.164964831279
-ninefifty
+ - 0.164964831279
+
 child passion
-0.128852222237
-ninefifty
+ - 0.128852222237
+
 child love
  - 0.212286603626
 
