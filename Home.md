@@ -1,3 +1,5 @@
 Welcome to the capstone wiki!
 
-[ParliamentModels](parliament_models)
+[Parliament models count](parliament_models)
+
+[Parliament models data](parliament_data)
